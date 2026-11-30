@@ -1,0 +1,46 @@
+name: Suggest a resource
+description: Suggest a public Claude skill, plugin, guide, or repository
+title: "[Resource]: "
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Canonical project or guide URL
+    validations:
+      required: true
+  - type: input
+    id: owner
+    attributes:
+      label: Maintainer or organization
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: What does it help someone do?
+      description: Summarize what the original source says, in your own words.
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Suggested category
+      placeholder: Research, video editing, app building, agents, etc.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and review notes
+      description: Note where you confirmed the purpose, license, and compatibility, if documented. Do not claim a public repo is open source unless it has a license.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmations
+      options:
+        - label: I have read the source and this is not a duplicate suggestion.
+          required: true
+        - label: I understand a listing is not a safety audit or Anthropic endorsement.
+          required: true
