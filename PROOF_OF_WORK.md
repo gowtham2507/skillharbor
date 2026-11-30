@@ -39,3 +39,16 @@ Do not claim user numbers, revenue, partnerships, or completed user research wit
 - Website and source repository: public.
 - User interviews, active users, and product outcomes: not yet measured.
 - Screenshots and recording: not captured yet; use the checklist above before submitting an application.
+
+## Open-source contribution readiness
+
+The repository now has contributor instructions, a review policy, a code of conduct, security reporting guidance, an MIT license for SkillHarbor's original code and documentation, and structured GitHub issue forms for resource suggestions and corrections. These make it easier to contribute responsibly; they do not show that outside contributions have happened or meet an application threshold.
+
+### Evidence to collect as real activity happens
+
+- Links to substantive outside pull requests, with merge dates and the accepted changes.
+- Number of unique external contributors with merged pull requests in the relevant 12-month window.
+- Evidence of actual users and outcomes only after measuring them, such as documented user sessions and resulting improvements.
+- If applying under Anthropic's open-ended invitation, a concise explanation of the ecosystem need and evidence that SkillHarbor serves it.
+
+Do not count draft issues, unmerged pull requests, self-authored work, or unmeasured interest as external adoption.
