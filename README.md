@@ -2,6 +2,8 @@
 
 An independent, source-first directory for discovering Claude Skills, plugins, agent references, project examples, and learning guides.
 
+**Live site:** [gowtham2507.github.io/skillharbor](https://gowtham2507.github.io/skillharbor/)
+
 ## What this site does
 
 - Lists 42 curated public resources across 11 categories.
@@ -17,7 +19,7 @@ Open `index.html` in a current browser. No build step or package installation is
 
 ## GitHub Pages
 
-To publish the site, enable GitHub Pages in the repository settings and select the `main` branch with the root folder. After Pages finishes building, the site will be available at `https://gowtham2507.github.io/skillharbor/`.
+The static site is published from the `main` branch root using GitHub Pages.
 
 ## Project evidence
 
